@@ -1,0 +1,1 @@
+"Open webcall-ui.html in browser. Requires retell-client-js-sdk installed locally." 
